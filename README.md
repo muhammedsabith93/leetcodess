@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/muhammedsabith93/leetcodess/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/muhammedsabith93/leetcodess/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/muhammedsabith93/leetcodess/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/muhammedsabith93/leetcodess/tree/master/0412-fizz-buzz) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/muhammedsabith93/leetcodess/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/muhammedsabith93/leetcodess/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muhammedsabith93/leetcodess/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/muhammedsabith93/leetcodess/tree/master/0242-valid-anagram) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/muhammedsabith93/leetcodess/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/muhammedsabith93/leetcodess/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/muhammedsabith93/leetcodess/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedsabith93/leetcodess/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/muhammedsabith93/leetcodess/tree/master/0389-find-the-difference) |
