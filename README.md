@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/muhammedsabith93/leetcodess/tree/master/0561-array-partition) |
 | [1480-running-sum-of-1d-array](https://github.com/muhammedsabith93/leetcodess/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/muhammedsabith93/leetcodess/tree/master/1672-richest-customer-wealth) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammedsabith93/leetcodess/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/muhammedsabith93/leetcodess/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/muhammedsabith93/leetcodess/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/muhammedsabith93/leetcodess/tree/master/0412-fizz-buzz) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammedsabith93/leetcodess/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String Matching
 |  |
 | ------- |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/muhammedsabith93/leetcodess/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedsabith93/leetcodess/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/muhammedsabith93/leetcodess/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammedsabith93/leetcodess/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -97,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/muhammedsabith93/leetcodess/tree/master/0561-array-partition) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muhammedsabith93/leetcodess/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Simulation
 |  |
 | ------- |
